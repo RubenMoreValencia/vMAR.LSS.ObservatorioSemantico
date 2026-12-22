@@ -1,0 +1,5 @@
+{
+  "project": "vMAR.LSS.ObservatorioSemantico",
+  "module": "observatorio",
+  "target": "lss_obs_cli"
+}
