@@ -1,3 +1,5 @@
+> **Continuidad H21** · Consulta [el expediente de cierre](docs/CIERRE_H21.md). H20 aprobado por el investigador. H21 pendiente de aceptación local.
+
 # vMAR.LSS.ObservatorioSemantico
 
 [Español](README.md) · [English](README.en.md)
