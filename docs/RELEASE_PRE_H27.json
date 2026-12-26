@@ -1,0 +1,10 @@
+{
+  "project": "vMAR.LSS.ObservatorioSemantico",
+  "milestone": "LSS-H21",
+  "version": "0.2.0-h21-candidate",
+  "state": "candidate-local-validation",
+  "approved_milestones": "H13-H20",
+  "formal_acceptance": "pending-owner",
+  "publication": "owner-managed",
+  "previous_release": "docs/RELEASE_PRE_H21.json"
+}
